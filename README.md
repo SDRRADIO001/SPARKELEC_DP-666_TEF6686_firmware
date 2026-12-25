@@ -1,20 +1,44 @@
-# TEF6686_DP666
-SPARKELEC DP-666 is a high-sensitivity radio based on NXP TEF6686 chip.
+# SPARKELEC DP-666 Official Firmware
 
-Official firmware link:
+This directory contains official firmware packages for the SPARKELEC DP-666 radio.
 
-https://github.com/PE5PVB/TEF6686_ESP32
+## Latest Firmware: V3.0.0
 
-https://github.com/flyoob/TEF6686_ESP32
+[Open the DP-666 V3.0.0 firmware package](./DP-666_v3.0.0_261223.zip)
 
-DP-666 flashing process:
+This package corresponds to the upstream [PE5PVB TEF6686_ESP32 V3.00 release](https://github.com/PE5PVB/TEF6686_ESP32/releases/tag/v300).
 
-1. Connect the radio to the computer using the TYPC-C data cable, and a new serial port number will appear in the device manager. If not, please install the CH430N driver.
+### Before You Update
 
-2. Press and hold the BOOT button on the radio, then press POWER to power on the radio and enter flashing mode.
+> **Use the complete flash package.** The flash layout changed in V3.0.0. Flash the bootloader, partition table, and firmware together. Do not flash only the firmware file.
 
-3. Download and unzip the firmware, execute the flash.bat flashing script, and enter the corresponding serial port number to start flashing.
+- The logbook uses a new storage location and starts empty after the update.
+- See the [upstream wiki](https://github.com/PE5PVB/TEF6686_ESP32/wiki) for first-time setup and key combinations.
 
-4. Wait for the flashing to end and restart the radio.
+### What's New in V3.0.0
 
-![16](https://github.com/user-attachments/assets/0f3a68c9-533b-4e55-a5cb-060826e906b5)
+Highlights from the upstream release notes:
+
+| Area | Changes |
+| --- | --- |
+| Reception | USB, LSB, CW, narrow FM, and synchronous AM (SAM); VHF coverage with 8.33 kHz airband channel spacing; expanded tuning ranges and more bandwidth filters. |
+| Decoders | On-screen CW, RTTY, and PSK31 decoding; improved weak-signal RDS decoding and RDS2 station logos. |
+| DX and tuning | Band spectrum and FM MPX displays, 1 kHz FM tuning steps, and EiBi station schedules. |
+| Controls and audio | Direct frequency entry on supported touchscreens, bandwidth preview, AM noise reduction, and SSB gain control. |
+| Fixes | Improvements to Wi-Fi memory use, RDS and traffic-announcement handling, and a fix for unintended menu entry from the DP-666 keypad. |
+
+See the [full upstream release notes](https://github.com/PE5PVB/TEF6686_ESP32/releases/tag/v300) for the complete changelog. The upstream notes also cover other hardware models.
+
+## Previous Versions
+
+| Version | Firmware Package |
+| --- | --- |
+| 2.20 | [DP-666_v2.20_250319.zip](./DP-666_v2.20_250319.zip) |
+| 2.11.25 RC | [DP-666_v2.11.25_RC_250228.zip](./DP-666_v2.11.25_RC_250228.zip) |
+| 2.11.05 | [DP-666_v2.11.05_240918.zip](./DP-666_v2.11.05_240918.zip) |
+| 2.11.03 | [DP-666_v2.11.03_240822.zip](./DP-666_v2.11.03_240822.zip) |
+
+## Upstream Projects
+
+- [PE5PVB / TEF6686_ESP32](https://github.com/PE5PVB/TEF6686_ESP32)
+- [flyoob / TEF6686_ESP32](https://github.com/flyoob/TEF6686_ESP32)
