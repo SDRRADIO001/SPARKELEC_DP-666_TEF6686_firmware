@@ -15,4 +15,5 @@ DP-666_v2.11.25_RC_250228
 DP-666_v2.20_250319
 
 DP-666_v3.0.0_261223.zip
+
 Note: This version is the official firmware <TEF6686_ESP32_release_v3.0.0>
