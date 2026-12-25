@@ -1,4 +1,4 @@
-# SPARKELEC DP-666 Official Firmware
+# SPARKELEC DP-666 Firmware
 
 This directory contains official firmware packages for the SPARKELEC DP-666 radio.
 
@@ -29,14 +29,25 @@ Highlights from the upstream release notes:
 
 See the [full upstream release notes](https://github.com/PE5PVB/TEF6686_ESP32/releases/tag/v300) for the complete changelog. The upstream notes also cover other hardware models.
 
-## Previous Versions
+## Previous Official Firmware Versions
 
-| Version | Firmware Package |
-| --- | --- |
-| 2.20 | [DP-666_v2.20_250319.zip](./DP-666_v2.20_250319.zip) |
-| 2.11.25 RC | [DP-666_v2.11.25_RC_250228.zip](./DP-666_v2.11.25_RC_250228.zip) |
-| 2.11.05 | [DP-666_v2.11.05_240918.zip](./DP-666_v2.11.05_240918.zip) |
-| 2.11.03 | [DP-666_v2.11.03_240822.zip](./DP-666_v2.11.03_240822.zip) |
+| Version | Package Date | Firmware Package |
+| --- | --- | --- |
+| 2.20 | 2025-03-19 | [DP-666_v2.20_250319.zip](./DP-666_v2.20_250319.zip) |
+| 2.11.25 RC | 2025-02-28 | [DP-666_v2.11.25_RC_250228.zip](./DP-666_v2.11.25_RC_250228.zip) |
+| 2.11.05 | 2024-09-18 | [DP-666_v2.11.05_240918.zip](./DP-666_v2.11.05_240918.zip) |
+| 2.11.03 | 2024-08-22 | [DP-666_v2.11.03_240822.zip](./DP-666_v2.11.03_240822.zip) |
+
+## Touchscreen Firmware (Separate Builds)
+
+These packages are maintained separately in the [Touch Firmware directory](../Touch%20firmware/README.md). They are not previous versions of the official firmware above.
+
+| Build | Package Date | Firmware Package |
+| --- | --- | --- |
+| 2.0.15mod17 | 2025-04-05 | [TEF6686_ESP32_2.0.15mod17-20250405.rar](../Touch%20firmware/TEF6686_ESP32_2.0.15mod17-20250405.rar) |
+| 2.0.15mod16 | 2025-02-18 | [TEF6686_ESP32_2.0.15mod16-20250218.rar](../Touch%20firmware/TEF6686_ESP32_2.0.15mod16-20250218.rar) |
+| 2.0.15mod15 | 2024-11-03 | [TEF6686_ESP32_2.0.15mod15-20241103.rar](../Touch%20firmware/TEF6686_ESP32_2.0.15mod15-20241103.rar) |
+| 2.0.15mod15 | 2024-10-22 | [TEF6686_ESP32_2.0.15mod15-20241022.rar](../Touch%20firmware/TEF6686_ESP32_2.0.15mod15-20241022.rar) |
 
 ## Upstream Projects
 
