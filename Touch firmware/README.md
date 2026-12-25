@@ -1,4 +1,4 @@
-# 威震天触摸固件
+# Megatron Touch Firmware
 
 Touchscreen firmware for the SPARKELEC DP-666 radio.
 
